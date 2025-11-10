@@ -75,7 +75,8 @@ ASCII 텍스트 기반 프로토콜 설계 및 예외처리</strong>를 이해�
 </body>
 </html>
 
-</li>
+
+<!--EndFragment-->
 
 ✅ 작성자: Dabin0312
 📅 최종 수정일: 2025-11-10

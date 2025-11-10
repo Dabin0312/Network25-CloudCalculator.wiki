@@ -71,53 +71,12 @@ ASCII 텍스트 기반 프로토콜 설계 및 예외처리</strong>를 이해�
 <p data-start="3936" data-end="3967">다중 접속 시에도 연산이 차단되지 않고 동시에 수행됨</p>
 </li>
 </ul>
-<hr data-start="3969" data-end="3972">
-<h2 data-start="3974" data-end="4010">🧾 9. 추가 자료 (Supplementary Notes)</h2>
-<ul data-start="4012" data-end="4200">
-<li data-start="4012" data-end="4037">
-<p data-start="4014" data-end="4037"><strong data-start="4014" data-end="4026">Language</strong>: Java 17</p>
-</li>
-<li data-start="4038" data-end="4073">
-<p data-start="4040" data-end="4073"><strong data-start="4040" data-end="4047">IDE</strong>: IntelliJ IDEA 2025.1.3</p>
-</li>
-<li data-start="4074" data-end="4113">
-<p data-start="4076" data-end="4113"><strong data-start="4076" data-end="4092">Network Type</strong>: TCP Stream Socket</p>
-</li>
-<li data-start="4114" data-end="4151">
-<p data-start="4116" data-end="4151"><strong data-start="4116" data-end="4128">Encoding</strong>: ASCII Text Protocol</p>
-</li>
-<li data-start="4152" data-end="4200">
-<p data-start="4154" data-end="4200"><strong data-start="4154" data-end="4170">Thread Model</strong>: FixedThreadPool + Runnable</p>
-</li>
-</ul>
-<hr data-start="4202" data-end="4205">
-<h2 data-start="4207" data-end="4243">🎯 10. 과제 목적 (Assignment Purpose)</h2>
-<p data-start="4245" data-end="4319">본 과제는 <strong data-start="4251" data-end="4281">네트워크 기반 병렬 서버 프로그래밍의 기본 개념</strong>을 실습하기 위해 설계되었다.<br data-start="4297" data-end="4300">
-학생은 다음을 직접 구현해야 했다:</p>
-<ol data-start="4320" data-end="4430">
-<li data-start="4320" data-end="4348">
-<p data-start="4323" data-end="4348">소켓 통신의 생성, 연결, 종료 과정 이해</p>
-</li>
-<li data-start="4349" data-end="4376">
-<p data-start="4352" data-end="4376">프로토콜 설계 및 텍스트 기반 명령 처리</p>
-</li>
-<li data-start="4377" data-end="4405">
-<p data-start="4380" data-end="4405">멀티스레드 환경에서의 클라이언트 동시 처리</p>
-</li>
-<li data-start="4406" data-end="4430">
-<p data-start="4409" data-end="4430">예외 발생 시 안정적인 에러 핸들링</p>
-</li>
-</ol>
-<hr data-start="4432" data-end="4435">
-<h2 data-start="4437" data-end="4465">📚 11. Reference &amp; Credit</h2>
-<ul data-start="4467" data-end="4636">
-<li data-start="4467" data-end="4524">
-<p data-start="4469" data-end="4524">Java™ Platform, Standard Edition 17 API Documentation</p>
-</li>
-<li data-start="4525" data-end="4575">
-<p data-start="4527" data-end="4575">Oracle: <em data-start="4535" data-end="4573">Java Networking (Socket Programming)</em></p>
-</li>
-<li data-start="4576" data-end="4636">
-<p data-start="4578" data-end="4636">Gachon University — Network Programming (2025, Prof. ****)</p></li></ul><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
+
+
+
+✅ 작성자: Dabin0312
+📅 최종 수정일: 2025-11-10
+🔗 Repository: [Network25-CloudCalculator](https://github.com/Dabin0312/Network25-CloudCalculator)
